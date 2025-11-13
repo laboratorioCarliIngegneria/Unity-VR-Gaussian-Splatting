@@ -1,0 +1,4 @@
+﻿<Solution>
+  <Project Path="GaussianSplattingEditor.csproj" />
+  <Project Path="GaussianSplatting.csproj" />
+</Solution>
